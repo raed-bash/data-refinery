@@ -1,0 +1,16 @@
+{
+  "name": "fuel-data-injection",
+  "version": "1.0.0",
+  "main": "etl.js",
+  "type": "module",
+  "scripts": {
+    "start": "node etl.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

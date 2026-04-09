@@ -1,0 +1,62 @@
+[
+  {
+    "file": "./input/cleaned_amuda.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس عامودا"
+  },
+  {
+    "file": "./input/cleaned_derik.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس ديريك"
+  },
+  {
+    "file": "./input/cleaned_jal-agha.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس جل آغا"
+  },
+  {
+    "file": "./input/cleaned_kojrat.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس كوجرات"
+  },
+  {
+    "file": "./input/cleaned_seker.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس سيكر"
+  },
+  {
+    "file": "./input/cleaned_tel-tamer.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس تل تمر"
+  },
+  {
+    "file": "./input/cleaned_darbasiyah.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس الدرباسية"
+  },
+  {
+    "file": "./input/cleaned_hasakah.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس الحسكة"
+  },
+  {
+    "file": "./input/cleaned_karki-laki.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس كركي لكي"
+  },
+  {
+    "file": "./input/cleaned_qamishli.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس قامشلو"
+  },
+  {
+    "file": "./input/cleaned_tarbesiya.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس تربسبيه"
+  },
+  {
+    "file": "./input/cleaned_zirkan.json",
+    "columnName": "اسم المجلس",
+    "value": "مجلس زركان"
+  }
+]
